@@ -20,6 +20,19 @@ Ici, ses listes complètes : les **577 skins**, les **306 maps** et les **45 gra
 | Prix | Prix du public du Flash Festival 2008 |
 | Monnaie | les blabillons (BBL) |
 
+## Les grandes dates
+
+- **16 août 2004** : première réunion des trois amis
+- **Fin décembre 2004** : la bêta ouvre au public, les premiers messages du forum datent du 31
+- **15 avril 2008** : la V2, surnommée « Powa » ([l'annonce](https://blablacapsule.com/blablaland/news/2008/#bienvenue-sur-blablaland-powa))
+- **Mai 2008** : Prix du public du Flash Festival, à Paris
+- **5 août 2008** : 45 grades au lieu de 26
+- **10 décembre 2010** : le record, 5 438 joueurs connectés en même temps
+- **15 septembre 2012** : un million d'inscrits ([l'annonce](https://blablacapsule.com/blablaland/news/2012/#1-million-de-blablas))
+- **12 mars 2015** : l'équipe annonce la fermeture et l'explique ([l'annonce](https://blablacapsule.com/blablaland/news/2015-2017/#blablaland-mauvais-jour))
+- **12 septembre 2017** : fermeture officielle, avec un message d'adieu de la Team Modo
+- **15 décembre 2017** : l'adresse blablaland.com passe chez un revendeur
+
 Pour en savoir plus :
 
 - [L'histoire de Blablaland, année par année](https://blablacapsule.com/blablaland/), avec ses sources
