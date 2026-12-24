@@ -1,0 +1,46 @@
+rang,grade,xp,heures,seuil_approche
+1,Ex Touriste,0,0,non
+2,Blabl'Anonyme,252,7,non
+3,Blabla Novice,504,14,non
+4,Blabla Timide,756,21,non
+5,Blabla Hésitant,1008,28,non
+6,Blabla Padawan,3024,84,non
+7,Blabl'Apprenti,4032,112,non
+8,Blabla Dynamique,5040,140,non
+9,P'tit Blabla,6048,168,non
+10,Blabla Disciple,7056,196,non
+11,Blabla Certifié,12852,357,non
+12,Blabl'Acharné,15120,420,non
+13,Blabla Perfectionnable,17388,483,non
+14,Blabla Scotché,19656,546,non
+15,Blabla Toxic,21924,609,non
+16,Blabl'Accompli,33264,924,non
+17,Blabla Déchaîné,37296,1036,non
+18,Blabla Perfectionné,41328,1148,non
+19,Blabla Respectable,45360,1260,non
+20,Blabla Bourrin,49392,1372,non
+21,Blabla Vaillant,68040,1890,non
+22,Blabla Costaud,74340,2065,non
+23,Blabla Champion,80640,2240,non
+24,Blabla Star,86940,2415,non
+25,Blabla Incontournable,93240,2590,non
+26,Blabla de Luxe,120960,3360,non
+27,Blabla Infernal,130032,3612,non
+28,Blabla Geek,139104,3864,non
+29,BBL Addicted,148176,4116,non
+30,Blablator,157248,4368,non
+31,Blabla Virtuose,195804,5439,non
+32,Blabla Vénérable,208152,5782,non
+33,Blabla Zen,220500,6125,non
+34,Blabla Noble,232848,6468,non
+35,Blabla Glorieux,245196,6811,non
+36,Sage Blabla,296352,8232,non
+37,Blabla Céleste,312480,8680,non
+38,Blabla Héroïque,328608,9128,non
+39,Maître Blabla,344736,9576,non
+40,Blabla Grandiose,360864,10024,non
+41,Blabla Mythique,448017,12445,oui
+42,Blabla Légendaire,455300,12647,oui
+43,Blabla Titan,494373,13733,oui
+44,Blabla Divin,499695,13880,oui
+45,Blabla Suprême,530374,14733,oui
