@@ -38,10 +38,12 @@ Pour en savoir plus :
 - [L'histoire de Blablaland, année par année](https://blablacapsule.com/blablaland/), avec ses sources
 - [Pourquoi Blablaland a fermé](https://blablacapsule.com/blablaland/fermeture/), dans les mots de l'équipe
 - [Est-ce que Blablaland existe encore ?](https://blablacapsule.com/blablaland/existe-encore/)
+- [Blablaland en vidéo](https://blablacapsule.com/blablaland/videos/) : bandes-annonces et interviews de l'équipe
 - [Retrouver ses amis de Blablaland](https://blablacapsule.com/blablaland/retrouver-ses-amis/)
 - [L'encyclopédie du jeu](https://blablacapsule.com/blablaland/encyclopedie/), 84 sujets
 - [La V1, de 2004 à 2008](https://blablacapsule.com/blablaland/v1/)
 - [Les 29 easter eggs](https://blablacapsule.com/blablaland/easter-eggs/)
+- [D'où viennent ces infos](https://blablacapsule.com/blablaland/sources/), et comment elles sont vérifiées
 
 ## Les 45 grades de Blablaland
 
