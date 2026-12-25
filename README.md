@@ -16,6 +16,7 @@ Ici, ses listes complètes : les **577 skins**, les **306 maps** et les **45 gra
 | Créateurs | [Psyche, seal3 et un dessinateur](https://blablacapsule.com/blablaland/createurs/), trois amis |
 | Studio | Niveau 99, fondé en 2008, dissous en 2015 |
 | Record | 5 438 joueurs connectés en même temps, le 10 décembre 2010 |
+| En moyenne | 1 037 joueurs en ligne, jour et nuit, en 2012 |
 | Comptes | 1 938 914 au compteur du site, le 25 août 2017 |
 | Prix | Prix du public du Flash Festival 2008 |
 | Monnaie | les blabillons (BBL) |
@@ -38,12 +39,34 @@ Pour en savoir plus :
 - [L'histoire de Blablaland, année par année](https://blablacapsule.com/blablaland/), avec ses sources
 - [Pourquoi Blablaland a fermé](https://blablacapsule.com/blablaland/fermeture/), dans les mots de l'équipe
 - [Est-ce que Blablaland existe encore ?](https://blablacapsule.com/blablaland/existe-encore/)
+- [Blablaland en chiffres](https://blablacapsule.com/blablaland/chiffres/) : combien de joueurs, le record, une journée type
 - [Blablaland en vidéo](https://blablacapsule.com/blablaland/videos/) : bandes-annonces et interviews de l'équipe
 - [Retrouver ses amis de Blablaland](https://blablacapsule.com/blablaland/retrouver-ses-amis/)
 - [L'encyclopédie du jeu](https://blablacapsule.com/blablaland/encyclopedie/), 84 sujets
 - [La V1, de 2004 à 2008](https://blablacapsule.com/blablaland/v1/)
 - [Les 29 easter eggs](https://blablacapsule.com/blablaland/easter-eggs/)
 - [D'où viennent ces infos](https://blablacapsule.com/blablaland/sources/), et comment elles sont vérifiées
+
+## Combien de joueurs avait Blablaland
+
+Le nombre de joueurs en ligne en même temps, d'après 53 765 relevés du compteur du site, retrouvés sur des pages archivées. [Le détail, et une journée type](https://blablacapsule.com/blablaland/chiffres/).
+
+<img src="blablaland-nombre-de-joueurs.webp" width="440" alt="La vie de Blablaland : le nombre de joueurs en ligne, jour après jour, de 2008 à 2017. Record : 5 438, en décembre 2010.">
+
+| Année | En moyenne | Plus haut relevé |
+|---|---:|---:|
+| 2008 | 294 | 1 105 |
+| 2009 | 520 | 1 549 |
+| 2010 | 914 | 2 881 |
+| 2011 | 1 031 | 3 216 |
+| 2012 | 1 037 | 3 076 |
+| 2013 | 882 | 2 433 |
+| 2014 | 713 | 1 802 |
+| 2015 | 407 | 1 574 |
+| 2016 | 312 | 895 |
+| 2017 | 167 | 601 |
+
+Le record de 5 438 a été annoncé par l'équipe : aucune page archivée ne date de ce moment-là.
 
 ## Les 45 grades de Blablaland
 
@@ -258,6 +281,7 @@ Le skin, c'était le look de son blabla. Les voici au mois de la news qui les an
 | [`skins.csv`](skins.csv) | skin | nom, mois de sortie, date estimée ou non, annonce officielle |
 | [`maps.csv`](maps.csv) | sortie | lieu, mois, nombre de maps, leurs noms, annonce officielle |
 | [`grades.csv`](grades.csv) | grade | rang, nom, XP, heures de tchat, seuil approché ou non |
+| [`connectes.csv`](connectes.csv) | jour, du 20 avril 2008 au 25 août 2017 | moyenne estimée des joueurs en ligne, heures relevées, plus bas, plus haut, leur heure (Paris), nombre de relevés |
 
 Sers-t'en librement. Si tu cites la Blablacapsule, d'autres anciens la trouveront.
 
@@ -265,10 +289,10 @@ Sers-t'en librement. Si tu cites la Blablacapsule, d'autres anciens la trouveron
 
 Les noms sont ceux du jeu. Les dates viennent des news officielles, gardées par la Wayback Machine. 45 skins n'ont pas de news à eux : leur date est estimée d'après leurs voisins.
 
-Il n'y a ici aucun joueur et aucune image du jeu. Une erreur, un oubli ? [Écris à la capsule](https://blablacapsule.com/contact).
+Il n'y a ici aucun nom de joueur et aucune image du jeu. Une erreur, un oubli ? [Écris à la capsule](https://blablacapsule.com/contact).
 
 ## In English
 
-Blablaland was a free French-language 2D chat game, played in the browser with Flash. It opened in late December 2004 and closed on 12 September 2017. This repository lists its 577 skins, 306 maps and 45 ranks, with their release dates. [The whole story in English](https://blablacapsule.com/blablaland/en/).
+Blablaland was a free French-language 2D chat game, played in the browser with Flash. It opened in late December 2004 and closed on 12 September 2017. This repository lists its 577 skins, 306 maps and 45 ranks, with their release dates, and how many players were online, day by day, from 2008 to 2017. [The whole story in English](https://blablacapsule.com/blablaland/en/).
 
 <sub>Fait par des fans, gratuit et non officiel, sans lien avec les auteurs de Blablaland.</sub>
