@@ -42,10 +42,11 @@ Pour en savoir plus :
 - [Blablaland en chiffres](https://blablacapsule.com/blablaland/chiffres/) : combien de joueurs, le record, une journée type
 - [Blablaland en vidéo](https://blablacapsule.com/blablaland/videos/) : bandes-annonces et interviews de l'équipe
 - [Retrouver ses amis de Blablaland](https://blablacapsule.com/blablaland/retrouver-ses-amis/)
-- [L'encyclopédie du jeu](https://blablacapsule.com/blablaland/encyclopedie/), 84 sujets
+- [L'encyclopédie du jeu](https://blablacapsule.com/blablaland/encyclopedie/), 86 sujets
 - [La V1, de 2004 à 2008](https://blablacapsule.com/blablaland/v1/)
 - [Les 29 easter eggs](https://blablacapsule.com/blablaland/easter-eggs/)
 - [D'où viennent ces infos](https://blablacapsule.com/blablaland/sources/), et comment elles sont vérifiées
+- [Blablaland dans la presse](https://blablacapsule.com/blablaland/sources/#dans-la-presse), de 2009 à 2020
 
 ## Combien de joueurs avait Blablaland
 
