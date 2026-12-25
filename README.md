@@ -6,6 +6,8 @@ Ici, ses listes complètes : les **577 skins**, les **306 maps** et les **45 gra
 
 👉 Tu y jouais ? [Tape ton ancien pseudo](https://blablacapsule.com/) : tu reverras ta fiche et ta liste d'amis. C'est gratuit et sans compte.
 
+🎯 Et il t'en reste quoi ? [Le quiz de Blablaland](https://blablacapsule.com/blablaland/quiz/) : dix questions, et ton grade au bout.
+
 ## En bref
 
 | | |
@@ -41,6 +43,7 @@ Pour en savoir plus :
 - [Est-ce que Blablaland existe encore ?](https://blablacapsule.com/blablaland/existe-encore/)
 - [Blablaland en chiffres](https://blablacapsule.com/blablaland/chiffres/) : combien de joueurs, le record, une journée type
 - [Blablaland en vidéo](https://blablacapsule.com/blablaland/videos/) : bandes-annonces et interviews de l'équipe
+- [Blablaland, tu te souviens ?](https://blablacapsule.com/blablaland/tu-te-souviens/) : la vidéo de la capsule, en 2 minutes
 - [Retrouver ses amis de Blablaland](https://blablacapsule.com/blablaland/retrouver-ses-amis/)
 - [L'encyclopédie du jeu](https://blablacapsule.com/blablaland/encyclopedie/), 86 sujets
 - [La V1, de 2004 à 2008](https://blablacapsule.com/blablaland/v1/)
