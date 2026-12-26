@@ -42,6 +42,7 @@ Pour en savoir plus :
 - [Pourquoi Blablaland a fermé](https://blablacapsule.com/blablaland/fermeture/), dans les mots de l'équipe
 - [Est-ce que Blablaland existe encore ?](https://blablacapsule.com/blablaland/existe-encore/)
 - [Blablaland en chiffres](https://blablacapsule.com/blablaland/chiffres/) : combien de joueurs, le record, une journée type
+- [Les jeux en ligne de notre enfance](https://blablacapsule.com/blablaland/jeux-en-ligne-annees-2000/) : 25 jeux des années 2000, et ceux qui existent encore
 - [Blablaland en vidéo](https://blablacapsule.com/blablaland/videos/) : bandes-annonces et interviews de l'équipe
 - [Blablaland, tu te souviens ?](https://blablacapsule.com/blablaland/tu-te-souviens/) : la vidéo de la capsule, en 2 minutes
 - [Retrouver ses amis de Blablaland](https://blablacapsule.com/blablaland/retrouver-ses-amis/)
