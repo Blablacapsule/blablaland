@@ -1,5 +1,7 @@
 # Blablaland
 
+[![Une soirée sur Blablaland, dessinée par la Blablacapsule : des blablas discutent par bulles autour d'un feu de camp](blablaland-une-soiree.webp)](https://blablacapsule.com/blablaland/)
+
 **Blablaland** était un jeu de tchat en 2D, gratuit et en français, qui se jouait dans le navigateur, en Flash. On y promenait son « blabla », un petit personnage rond, de map en map, en discutant par bulles. Trois amis l'ont ouvert fin décembre 2004. Il a fermé le 12 septembre 2017.
 
 Ici, ses listes complètes : les **577 skins**, les **306 maps** et les **45 grades**, avec leurs dates. Elles viennent de la [Blablacapsule](https://blablacapsule.com/), l'archive du jeu faite par des fans.
