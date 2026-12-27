@@ -29,6 +29,7 @@ Ici, ses listes complètes : les **577 skins**, les **306 maps** et les **45 gra
 
 - **16 août 2004** : première réunion des trois amis
 - **Fin décembre 2004** : la bêta ouvre au public, les premiers messages du forum datent du 31
+- **27 juin 2005** : le site officiel ouvre ([l'annonce](https://blablacapsule.com/blablaland/news/2005-2007/#le-site-blablaland))
 - **15 avril 2008** : la V2, surnommée « Powa » ([l'annonce](https://blablacapsule.com/blablaland/news/2008/#bienvenue-sur-blablaland-powa))
 - **Mai 2008** : Prix du public du Flash Festival, à Paris
 - **5 août 2008** : 45 grades au lieu de 26
@@ -41,6 +42,7 @@ Ici, ses listes complètes : les **577 skins**, les **306 maps** et les **45 gra
 Pour en savoir plus :
 
 - [L'histoire de Blablaland, année par année](https://blablacapsule.com/blablaland/), avec ses sources
+- [Un jour sur Blablaland](https://blablacapsule.com/blablaland/news/) : choisis une date, la news de ce jour-là s'ouvre
 - [Pourquoi Blablaland a fermé](https://blablacapsule.com/blablaland/fermeture/), dans les mots de l'équipe
 - [Est-ce que Blablaland existe encore ?](https://blablacapsule.com/blablaland/existe-encore/)
 - [Blablaland en chiffres](https://blablacapsule.com/blablaland/chiffres/) : combien de joueurs, le record, une journée type
@@ -288,6 +290,7 @@ Le skin, c'était le look de son blabla. Les voici au mois de la news qui les an
 | [`skins.csv`](skins.csv) | skin | nom, mois de sortie, date estimée ou non, annonce officielle |
 | [`maps.csv`](maps.csv) | sortie | lieu, mois, nombre de maps, leurs noms, annonce officielle |
 | [`grades.csv`](grades.csv) | grade | rang, nom, XP, heures de tchat, seuil approché ou non |
+| [`news.csv`](news.csv) | news officielle, de juin 2005 à juin 2017 | date, titre, ce qu'elle annonce, adresse de son texte entier |
 | [`connectes.csv`](connectes.csv) | jour, du 20 avril 2008 au 25 août 2017 | moyenne estimée des joueurs en ligne, heures relevées, plus bas, plus haut, leur heure (Paris), nombre de relevés |
 
 Sers-t'en librement. Si tu cites la Blablacapsule, d'autres anciens la trouveront.
@@ -300,6 +303,6 @@ Il n'y a ici aucun nom de joueur et aucune image du jeu. Une erreur, un oubli ? 
 
 ## In English
 
-Blablaland was a free French-language 2D chat game, played in the browser with Flash. It opened in late December 2004 and closed on 12 September 2017. This repository lists its 577 skins, 306 maps and 45 ranks, with their release dates, and how many players were online, day by day, from 2008 to 2017. [The whole story in English](https://blablacapsule.com/blablaland/en/).
+Blablaland was a free French-language 2D chat game, played in the browser with Flash. It opened in late December 2004 and closed on 12 September 2017. This repository lists its 577 skins, 306 maps and 45 ranks, with their release dates, the 734 news posts of the team, and how many players were online, day by day, from 2008 to 2017. [The whole story in English](https://blablacapsule.com/blablaland/en/).
 
 <sub>Fait par des fans, gratuit et non officiel, sans lien avec les auteurs de Blablaland.</sub>
