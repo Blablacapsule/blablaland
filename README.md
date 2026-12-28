@@ -21,7 +21,7 @@ Ici, ses listes complètes : les **577 skins**, les **306 maps** et les **45 gra
 | Studio | Niveau 99, fondé en 2008, dissous en 2015 |
 | Record | 5 438 joueurs connectés en même temps, le 10 décembre 2010 |
 | En moyenne | 1 037 joueurs en ligne, jour et nuit, en 2012 |
-| Comptes | 1 938 914 au compteur du site, le 25 août 2017 |
+| Comptes créés | près de 2,5 millions : 525 157 sur la V1, en mars 2008, puis 1 938 914 sur la V2, repartie de zéro, le 25 août 2017 |
 | Prix | Prix du public du Flash Festival 2008 |
 | Monnaie | les blabillons (BBL) |
 
@@ -292,6 +292,7 @@ Le skin, c'était le look de son blabla. Les voici au mois de la news qui les an
 | [`grades.csv`](grades.csv) | grade | rang, nom, XP, heures de tchat, seuil approché ou non |
 | [`news.csv`](news.csv) | news officielle, de juin 2005 à juin 2017 | date, titre, ce qu'elle annonce, adresse de son texte entier |
 | [`connectes.csv`](connectes.csv) | jour, du 20 avril 2008 au 25 août 2017 | moyenne estimée des joueurs en ligne, heures relevées, plus bas, plus haut, leur heure (Paris), nombre de relevés |
+| [`inscrits.csv`](inscrits.csv) | jour, du 29 juin 2005 au 25 août 2017 | version du jeu (V1 ou V2, repartie de zéro en avril 2008), nombre de comptes créés |
 
 Sers-t'en librement. Si tu cites la Blablacapsule, d'autres anciens la trouveront.
 
@@ -303,6 +304,6 @@ Il n'y a ici aucun nom de joueur et aucune image du jeu. Une erreur, un oubli ? 
 
 ## In English
 
-Blablaland was a free French-language 2D chat game, played in the browser with Flash. It opened in late December 2004 and closed on 12 September 2017. This repository lists its 577 skins, 306 maps and 45 ranks, with their release dates, the 734 news posts of the team, and how many players were online, day by day, from 2008 to 2017. [The whole story in English](https://blablacapsule.com/blablaland/en/).
+Blablaland was a free French-language 2D chat game, played in the browser with Flash. It opened in late December 2004 and closed on 12 September 2017. This repository lists its 577 skins, 306 maps and 45 ranks, with their release dates, the 734 news posts of the team, how many players were online, day by day, from 2008 to 2017, and how many accounts had been created since 2005 (nearly 2.5 million in the end). [The whole story in English](https://blablacapsule.com/blablaland/en/).
 
 <sub>Fait par des fans, gratuit et non officiel, sans lien avec les auteurs de Blablaland.</sub>
