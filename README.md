@@ -10,6 +10,8 @@ Ici, ses listes complètes : les **577 skins**, les **306 maps** et les **45 gra
 
 🎯 Et il t'en reste quoi ? [Le quiz de Blablaland](https://blablacapsule.com/blablaland/quiz/) : dix questions, et ton grade au bout.
 
+🇬🇧 [Blablaland in English](https://blablacapsule.com/blablaland/en/): what it was, how it played and why it closed.
+
 ## En bref
 
 | | |
@@ -53,6 +55,9 @@ Pour en savoir plus :
 - [L'encyclopédie du jeu](https://blablacapsule.com/blablaland/encyclopedie/), 86 sujets
 - [La V1, de 2004 à 2008](https://blablacapsule.com/blablaland/v1/)
 - [Les 29 easter eggs](https://blablacapsule.com/blablaland/easter-eggs/)
+- [Les pouvoirs, montures et bliblis](https://blablacapsule.com/blablaland/pouvoirs/), datés d'après les news
+- [Les jeux comme Blablaland](https://blablacapsule.com/blablaland/jeux-comme-blablaland/) encore ouverts aujourd'hui
+- [Blablaland en images](https://blablacapsule.com/blablaland/images/) : affiches, fonds d'écran, et des boutons pour ton site
 - [D'où viennent ces infos](https://blablacapsule.com/blablaland/sources/), et comment elles sont vérifiées
 - [Blablaland dans la presse](https://blablacapsule.com/blablaland/sources/#dans-la-presse), de 2009 à 2020
 
